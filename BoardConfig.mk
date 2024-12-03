@@ -27,7 +27,7 @@ AB_OTA_PARTITIONS += \
 endif
 
 # Display
-TARGET_SCREEN_DENSITY := 420
+TARGET_SCREEN_DENSITY := 400
 
 # Partitions
 ifeq ($(TARGET_DEVICE), daisy)
